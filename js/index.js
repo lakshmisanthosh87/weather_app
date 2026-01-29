@@ -6,7 +6,7 @@ window.addEventListener("load", () => {
       getWeatherByLocation(lat, lon);
     });
   } else {
-    alert("Geolocation not supported by this browser");
+    alert("Geolocation not supported by this browser")
   }
 });
 
